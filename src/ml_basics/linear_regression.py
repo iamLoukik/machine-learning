@@ -89,7 +89,7 @@ class LinearRegressionGD:
 
     def predict(self, X: np.ndarray) -> np.ndarray:
         """Predict target values for one or more samples."""
-        if self.coef_ is None or self.intercept_ is None or self.n_features_in is None:
+        if self.coef_ is None or self.intercept_ is None or self.n_features_in_ is None:
             raise RuntimeError("Call fit before predict")
 
         features = self._as_feature_matrix(X)
