@@ -93,7 +93,7 @@ class LinearRegressionGD:
             raise RuntimeError("Call fit before predict")
 
         features = self._as_feature_matrix(X)
-        if features.shape[1] != self.n_features_in:
+        if features.shape[1] != self.n_features_in_:
             raise ValueError(
                 f"X has {features.shape[1]} features; expected {self.n_features_in_}"
             )
